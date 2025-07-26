@@ -1,0 +1,9 @@
+{
+  "_id": "zL6XcRJTKnyB0YPRUuuv0xPklAriPeEn",
+  "expires": {
+    "$date": {
+      "$numberLong": "1753543821300"
+    }
+  },
+  "session": "{\"cookie\":{\"originalMaxAge\":3600000,\"expires\":\"2025-07-26T15:30:20.754Z\",\"httpOnly\":true,\"path\":\"/\"},\"user\":{\"name\":\"Alessandra Rezende\",\"email\":\"alessandra@teste.com\",\"age\":37}}"
+}

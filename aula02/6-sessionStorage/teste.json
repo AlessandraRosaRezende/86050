@@ -1,0 +1,9 @@
+{
+  "_id": "dlrAA3Xypn7AjXKkrGOc9Z8GtupZvCye",
+  "expires": {
+    "$date": {
+      "$numberLong": "1753539267999"
+    }
+  },
+  "session": "{\"cookie\":{\"originalMaxAge\":null,\"expires\":null,\"httpOnly\":true,\"path\":\"/\"},\"counter\":1,\"user\":\"pepe\",\"admin\":true}"
+}

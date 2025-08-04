@@ -4,6 +4,7 @@ const { createHash, isValidPassword } = require('../utils/utils');
 async function registerUser(userData) {
   const existingUser = await userModel.findOne({ email: userData.email });
   if (existingUser) throw new Error('Usuário já existe');
+
   const hashPass = createHash(userData.password);
   const newUser = {
     first_name: userData.first_name,
@@ -44,3 +45,7 @@ module.exports = {
   registerUser,
   loginUser
 };
+
+// Senha enviada: 123456
+// Senha enviada hasheada: $2b$10$UbLbJymzQ.RpNtm / p7ahrOhxPpqIjCjvmXxJNVbmyYM9axCyxDQTa
+// Hash salvo: $2b$10$VrjUn.E9CmmiKDzA3GEeKOSmte3R11rTM9A9nZm1GyVpTdqRq9GPK

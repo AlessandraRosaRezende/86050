@@ -14,7 +14,7 @@ app.post('/login', (req, res) => {
   const token = generateToken({ email });
   res.cookie('auth_token', token, {
     maxAge: 60 * 1000,
-    httpOnly: false
+    httpOnly: true
   });
   res.sendStatus(200);
 });

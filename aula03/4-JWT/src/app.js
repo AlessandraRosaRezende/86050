@@ -27,7 +27,7 @@ app.post('/login', (req, res) => {
   const user = users.find(user => user.email === email && user.password === password);
   if (!user) return res.status(400).send({ status: 'error', error: 'Invalid credentials' });
 
-  const access_token = generateToken(user);
+  const access_token = generateToken(user.email);
   res.send({ status: "success", access_token })
 });
 

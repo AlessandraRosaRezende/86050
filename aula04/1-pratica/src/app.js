@@ -1,10 +1,9 @@
+require('dotenv').config();
 const express = require('express');
 const mongoose = require('mongoose');
 const cookieParser = require('cookie-parser');
 const handlebars = require('express-handlebars');
 const path = require('path');
-require('dotenv').config();
-
 const apiRoutes = require('./routes/user.router');
 const viewRoutes = require('./routes/view.router');
 
@@ -23,7 +22,7 @@ mongoose.connect(process.env.MONGO_URI)
   .catch(console.error);
 
 app.get('/', (req, res) => {
-  res.redirect('/users/login');
+  res.redirect('/users/register');
 });
 
 app.use('/api/users', apiRoutes);

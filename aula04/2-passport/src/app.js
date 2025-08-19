@@ -14,6 +14,8 @@ const app = express();
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser(process.env.COOKIE_SECRET));
+initializePassport();
+app.use(passport.initialize())
 
 app.engine('handlebars', handlebars.engine());
 app.set('view engine', 'handlebars');

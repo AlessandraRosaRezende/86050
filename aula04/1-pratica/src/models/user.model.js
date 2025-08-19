@@ -2,11 +2,11 @@ const mongoose = require('mongoose');
 const { hashPassword } = require('../utils/auth');
 
 const userSchema = new mongoose.Schema({
-  first_name: String,
-  last_name: String,
-  email: { type: String, unique: true },
+  first_name: { type: String },
+  last_name: { type: String },
+  email: { type: String },
   role: { type: String, default: 'user' },
-  password: String,
+  password: { type: String },
 });
 
 userSchema.pre('save', async function (next) {

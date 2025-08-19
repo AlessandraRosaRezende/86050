@@ -10,7 +10,6 @@ router.get('/login', checkNotAuth, showLogin);
 router.get('/register', checkNotAuth, showRegister);
 router.post('/register', register);
 // router.get('/current', passport.authenticate('jwt', { session: false, failureRedirect: '/users/login' }), showCurrent);
-// router.get('/current', passport.authenticate('jwt', { session: false }), showCurrent);
-router.get('/current', passportCall('jwt'), authorization('admin'), showCurrent)
+router.get('/current', passportCall('jwt'), authorization('user'), showCurrent)
 
 module.exports = router;
